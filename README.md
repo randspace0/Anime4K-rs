@@ -15,7 +15,7 @@ Anime4k repository: https://github.com/bloc97/Anime4K
 ```
 [andraantariksa@LaptopnyaAndra] anime4k-rs
 Anime4K-rs 0.1
-Andra Antariksa <andra.antariksa@gmail.com>
+Andra Antariksa <randspace0@protonmail.me>
 A High-Quality Real Time Upscaler for Anime Video
 
 USAGE:
