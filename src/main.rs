@@ -7,7 +7,7 @@ mod test;
 fn main() {
     let matches = Command::new("Anime4K-rs")
         .version("0.2")
-        .author("randspace0 <randspace@proton.me>")
+        .author("randspace <randspace@proton.me>")
         .about("A High-Quality Real Time Upscaler for Anime Video")
         .arg(
             Arg::new("INPUT")
