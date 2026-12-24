@@ -13,9 +13,9 @@ Anime4k repository: https://github.com/bloc97/Anime4K
 3. Run the compiled program
 
 ```
-[andraantariksa@LaptopnyaAndra] anime4k-rs
+[randspace@LaptopnyaAndra] anime4k-rs
 Anime4K-rs 0.1
-Andra Antariksa <randspace0@protonmail.me>
+randspace <randspace@proton.me>
 A High-Quality Real Time Upscaler for Anime Video
 
 USAGE:
@@ -56,4 +56,4 @@ You can take a look on [assets](assets/) for more preview
 
 The project are [MIT licensed](LICENSE), except for the image.
 
-All art assets used are for demonstration and educational purposes. All rights are reserved to their original owners. If you (as a person or a company) own the art and do not wish it to be associated with this project, please contact me at **andra.antariksa [at] gmail.com** and I will gladly take it down.
+All art assets used are for demonstration and educational purposes. All rights are reserved to their original owners. If you (as a person or a company) own the art and do not wish it to be associated with this project, please contact me at **randspace [at] gmail.com** and I will gladly take it down.
