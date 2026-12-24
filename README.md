@@ -15,7 +15,7 @@ Anime4k repository: https://github.com/bloc97/Anime4K
 ```
 [randspace0@LaptopnyaAndra] anime4k-rs
 Anime4K-rs 0.1
-randspace0 <randspace0@proton.me>
+randspace0 <randspace@proton.me>
 A High-Quality Real Time Upscaler for Anime Video
 
 USAGE:
