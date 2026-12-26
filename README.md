@@ -13,7 +13,7 @@ Anime4k repository: https://github.com/bloc97/Anime4K
 3. Run the compiled program
 
 ```
-[randspace@LaptopnyaAndra] anime4k-rs
+[randspace@mylaptop] anime4k-rs
 Anime4K-rs 0.1
 randspace <randspace@proton.me>
 A High-Quality Real Time Upscaler for Anime Video
